@@ -96,7 +96,7 @@ Panel klienta → **Domeny** → `adventsplits.pl` → **Strefa DNS** / **Rekord
 
 - **Kopia bazy:** Supabase → Database → Backups. W planie Free kopie robią się automatycznie, ale nie da się ich pobrać. Jeśli chcesz mieć własną, poproś mnie, a zrobię ją przez `pg_dump`.
 - **Alert na błędy:** Vercel → Logs → filtr `level":"error` → możesz ustawić powiadomienie.
-- **Uśpienie bazy:** darmowy projekt Supabase usypia się po tygodniu bez ruchu. Od połowy listopada wejścia z rolki go nie dopuszczą, ale jeśli strona długo stoi pusta, zajrzyj do panelu Supabase i kliknij *Restore*.
+- **Uśpienie bazy:** darmowy projekt Supabase usypia się po tygodniu bez ruchu. Codzienne zadanie Vercela (`/api/cron/keepalive`, 7:00 czasu polskiego) odpytuje bazę, żeby do tego nie doszło. Podgląd: Vercel → Settings → Cron Jobs. Jeśli mimo to przyjdzie mail o uśpieniu, kliknij *Restore* w panelu Supabase.
 - **Link w bio** na Instagramie zmień na `adventsplits.pl`.
 
 ---
