@@ -37,8 +37,10 @@ describe("streaks and stats", () => {
   });
 
   it("achievements unlock at their thresholds", () => {
-    // first challenge of each of the 7 categories
+    // first challenge of each category, padded to 7 completed days
     const idx = [...new Set(ALL_CHALLENGES.map((c) => c.category))].map((cat) => ALL_CHALLENGES.findIndex((c) => c.category === cat));
+    expect(idx.length).toBeGreaterThanOrEqual(5);
+    for (let i = 0; idx.length < 7; i++) if (!idx.includes(i)) idx.push(i);
     const list = idx.map((ci, i) => a(i + 1, true, ci));
     const on = computeAchievements(computeStats(list, 7))
       .filter((x) => x.unlocked)

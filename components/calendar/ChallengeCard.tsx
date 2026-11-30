@@ -160,10 +160,12 @@ export function ChallengeCard({
         {c.swap && (
           <motion.div variants={item} className="mt-3 flex gap-3 border border-line p-4">
             <Shuffle size={18} className="mt-0.5 shrink-0 text-mustard" aria-hidden />
-            <p className="text-sm leading-relaxed text-cream/85">
-              <span className="font-bold uppercase tracking-wider text-mustard">Inna dyscyplina? </span>
-              {c.swap}
-            </p>
+            <div className="text-sm leading-relaxed text-cream/85">
+              <p className="font-bold uppercase tracking-wider text-mustard">Zamiast biegu</p>
+              {c.swap.split("\n").filter(Boolean).map((line) => (
+                <p key={line} className="mt-1.5">{line}</p>
+              ))}
+            </div>
           </motion.div>
         )}
 

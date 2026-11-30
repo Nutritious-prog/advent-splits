@@ -309,7 +309,7 @@ function ChallengeForm({ initial, onSaved }: { initial: Challenge; onSaved: () =
             />
           ),
         })}
-        {F({ label: "Zamiennik dla innej dyscypliny", children: <textarea className={inp} rows={2} value={c.swap} onChange={(e) => set("swap", e.target.value)} /> })}
+        {F({ label: "Zamiast biegu (jedna alternatywa w linii)", children: <textarea className={inp} rows={2} value={c.swap} onChange={(e) => set("swap", e.target.value)} /> })}
       </div>
       <p className="-mt-2 text-xs text-cream/55">Jedno aktywne wyzwanie na dzień. Teksty mogą zawierać formy [męska|żeńska], np. [Przebiegłem|Przebiegłam].</p>
       {F({ label: "Jednostka wyniku (np. km, s, powt., min:s)", children: <input className={inp} value={c.resultUnit} onChange={(e) => set("resultUnit", e.target.value)} maxLength={40} /> })}

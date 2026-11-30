@@ -20,7 +20,7 @@ const CAT_ICON: Record<string, string> = {
 const STEPS = [
   { icon: DoorOpen, t: "Otwórz okienko", d: "Codziennie o północy (czasu polskiego) odblokowuje się nowe. Przegapione możesz nadrobić." },
   { icon: Sparkles, t: "Ten sam split dla wszystkich", d: "Każdego dnia cała ekipa dostaje to samo wyzwanie. Porównujcie wyniki i screeny ze Stravy." },
-  { icon: Flag, t: "Zrób to po swojemu", d: "Bieg, rower, pływanie, wzniesienia, siła, mobility. Każdy dzień ma wersję łatwiejszą, trudniejszą i zamiennik dla innej dyscypliny." },
+  { icon: Flag, t: "Zrób to po swojemu", d: "Każdego dnia trening biegowy, a do tego wersja łatwiejsza, trudniejsza i jedna lub dwie alternatywy: rower, basen, siła albo mata." },
   { icon: Check, t: "Zapal segment medalu", d: "Odhacz dzień, dodaj wynik i wrzuć grafikę do relacji. 24 segmenty dają medal FINISHER." },
 ];
 
@@ -28,7 +28,7 @@ const FAQ = [
   ["Czy muszę zakładać konto?", "Nie. Wystarczy nick. Bez hasła i bez maila."],
   ["Co jeśli wyczyszczę dane przeglądarki?", "Postęp jest w naszej bazie, ale klucz do niego trzyma tylko ta przeglądarka. Wracaj więc zawsze na tym samym telefonie i w tej samej aplikacji: jeśli dołączysz z Instagrama, wracaj przez Instagram. Wyczyszczenie danych przeglądarki albo tryb prywatny odetnie dostęp."],
   ["Mogę nadrabiać zaległe dni?", "Tak. Każde odblokowane okienko zostaje otwarte do końca, także po 24 grudnia. Przyszłych nie da się otworzyć wcześniej (serwer pilnuje, nie Twój zegarek)."],
-  ["Nie biegam, jeżdżę na rowerze albo pływam. To dla mnie?", "Tak. Kalendarz jest dla ludzi od sportów wytrzymałościowych, a każdy dzień ma zamiennik dla innej dyscypliny: dzień biegowy zrobisz na rowerze lub w basenie, dzień basenowy na rowerze lub biegiem."],
+  ["Nie biegam, jeżdżę na rowerze albo pływam. To dla mnie?", "Tak. Głównym treningiem każdego dnia jest bieg, ale każdy dzień ma też alternatywę w innej dyscyplinie, najczęściej na rowerze lub w basenie. Wybierasz to, co pasuje do Ciebie."],
   ["Czy wszyscy mają te same wyzwania?", "Tak. Dzień 8 to ten sam split dla każdego uczestnika, więc możecie się porównywać, ścigać i wymieniać wynikami."],
   ["Jak ciężko będzie?", "W większości spokojnie lub umiarkowanie, z mocniejszymi akcentami w weekendy i dniami regeneracji pomiędzy. To nie jest plan treningowy: jeśli masz swój plan, wybierz wersję łatwiejszą lub zamiennik, który do niego pasuje."],
 ];
@@ -226,14 +226,14 @@ export function Landing(props: {
         <div className="mx-auto max-w-6xl px-4">
           <div className="grid gap-10 lg:grid-cols-[1fr_1.4fr]">
             <div>
-              <p className="eyebrow">24 wyzwania · 7 dyscyplin</p>
+              <p className="eyebrow">24 treningi biegowe · alternatywy na każdy dzień</p>
               <h2 id="cat-h" className="display mt-3 text-5xl sm:text-6xl">
                 Co Cię
                 <br />
                 czeka
               </h2>
               <p className="mt-5 max-w-sm text-cream/60">
-                Progresje, podbiegi, sweet spot na trenażerze, piramida w basenie, 300 metrów w górę, test 5 km na półmetku i wigilijny rozruch na mecie. Konkretnie, ale bez zajeżdżania się.
+                Progresje, podbiegi, tempo, fartlek, 300 metrów w górę, test 5 km na półmetku i wigilijny rozruch na mecie. Mocne dni przeplatane lekkimi. Konkretnie, ale bez zajeżdżania się.
               </p>
             </div>
             <ul className="grid grid-cols-2 gap-px border border-line bg-line sm:grid-cols-4">
@@ -248,7 +248,7 @@ export function Landing(props: {
 
           <div className="mt-14 grid gap-4 sm:grid-cols-3">
             {[
-              ["Dla wytrzymałościowców", "Biegasz, jeździsz, pływasz albo chodzisz po górach? Każdy dzień ma zamiennik dla Twojej dyscypliny i dwie wersje trudności."],
+              ["Dla wytrzymałościowców", "Kalendarz jest biegowy, ale każdy dzień ma alternatywę na rowerze, w basenie albo na macie i dwie wersje trudności."],
               ["Jeden kalendarz", "Wszyscy robią to samo tego samego dnia. Porównujecie wyniki, wrzucacie screeny i nikt nie mówi, że miał łatwiej."],
               ["Z głową", "Mocne akcenty w weekendy, regeneracja w tygodniu. Nie ćwicz przez ból i dopasuj dzień do swojego planu treningowego."],
             ].map(([t, x]) => (

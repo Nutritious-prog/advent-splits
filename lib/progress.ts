@@ -100,7 +100,7 @@ export function computeAchievements(s: Stats): Achievement[] {
     b("no-excuses", "NO EXCUSES?", "Trzy ukończone wyzwania.", s.completed, 3),
     b("on-fire", "SERIA", "Pięć okienek z rzędu.", s.longestStreak, 5),
     b("questionable", "QUESTIONABLE DECISIONS", "Siedem ukończonych wyzwań.", s.completed, 7),
-    b("multisport", "MULTISPORT", "Wyzwania z pięciu różnych dyscyplin.", s.categoriesCompleted, 5),
+    b("multisport", "MULTISPORT", "Treningi z pięciu różnych kategorii.", s.categoriesCompleted, 5),
     b("halfway", "HALFWAY THERE", `${half} ukończonych wyzwań.`, s.completed, half),
     b("protocol", "PROTOKÓŁ", "Pięć zapisanych wyników.", s.results, 5),
     b("legend", "FULL DISTANCE", `Wszystkie ${total} wyzwania ukończone.`, s.completed, total),
